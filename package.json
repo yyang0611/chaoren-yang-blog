@@ -1,0 +1,19 @@
+{
+  "name": "chaoren-yang-blog",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "超人羊的个人技术博客 - 前端开发与 AI 探索",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.29"
+  }
+}
